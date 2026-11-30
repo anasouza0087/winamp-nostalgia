@@ -1,0 +1,21 @@
+.line-separator {
+  flex: 1px;
+  height: 6px;
+  background-color: #e88725;
+  border-radius: 8px;
+  border: 1px solid #dbd2d0ef;
+}
+
+.title-separator {
+  color: #fff;
+  font-weight: bold;
+}
+
+.container-separator {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px;
+  gap: 20px;
+}
